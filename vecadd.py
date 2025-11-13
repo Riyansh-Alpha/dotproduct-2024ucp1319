@@ -15,6 +15,9 @@ print("Enter v1")
 for i in range(n):
 	a=float(input())
 	v1.append(a)
+	
+	
+	
 print("Enter v2")
 for i in range(n):
 	a=float(input())
